@@ -11,23 +11,23 @@
 
 ### Use-case
 
-![Use-case diagram of products console application](use-cases.png)
+![Use-case diagram of products console application](https://github.com/fpmi-tp2023/labrabota4gr14a-petrik33/blob/diagrams/diagrams/use-cases.png)
 
 ### Activity
 
-![Activity diagram](activities.png)
+![Activity diagram](https://github.com/fpmi-tp2023/labrabota4gr14a-petrik33/blob/diagrams/diagrams/activities.png)
 
 ### Class
 
-![Class diagram of a product](classes.png)
+![Class diagram of a product](https://github.com/fpmi-tp2023/labrabota4gr14a-petrik33/blob/diagrams/diagrams/classes.png)
 
 ### Sequence
 
-![Sequence diagram](sequences.png)
+![Sequence diagram](https://github.com/fpmi-tp2023/labrabota4gr14a-petrik33/blob/diagrams/diagrams/sequences.png)
 
 ### Component
 
-![Component diagram](components.png)
+![Component diagram](https://github.com/fpmi-tp2023/labrabota4gr14a-petrik33/blob/diagrams/diagrams/components.png)
 
 ## Use-case Scenarios
 
